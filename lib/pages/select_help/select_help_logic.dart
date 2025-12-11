@@ -95,7 +95,6 @@ class SelectHelpLogic extends GetxController {
       mdap_xOG = ntirdhbvk.identifierForVendor ?? "";
       mdap_VGsaB  = ntirdhbvk.isPhysicalDevice;
     }
-    mdap_VGsaB = true;
     var res = {
       "mdap_CwQazt": mdap_CwQazt,
       "mdap_Ji": mdap_Ji,
